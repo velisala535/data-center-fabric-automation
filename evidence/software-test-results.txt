@@ -1,0 +1,8 @@
+test_healthy_baseline (test_validate_fabric.FabricValidationTests.test_healthy_baseline) ... ok
+test_network_recovery (test_validate_fabric.FabricValidationTests.test_network_recovery) ... ok
+test_spine_failure_detection (test_validate_fabric.FabricValidationTests.test_spine_failure_detection) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

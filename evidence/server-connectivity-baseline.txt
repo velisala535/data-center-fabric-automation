@@ -1,0 +1,105 @@
+=== SERVER INTERFACES AND ROUTES ===
+=== SERVER 1 ===
+65: eth1@if66: <BROADCAST,MULTICAST,UP,LOWER_UP,M-DOWN> mtu 9500 qdisc noqueue state UP 
+    link/ether aa:c1:ab:ac:ba:84 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.10/24 scope global eth1
+       valid_lft forever preferred_lft forever
+    inet6 fe80::a8c1:abff:feac:ba84/64 scope link 
+       valid_lft forever preferred_lft forever
+default via 172.20.20.1 dev eth0 
+172.20.20.0/24 dev eth0 scope link  src 172.20.20.9 
+192.168.0.0/16 via 192.168.1.1 dev eth1 
+192.168.1.0/24 dev eth1 scope link  src 192.168.1.10 
+=== SERVER 2 ===
+68: eth1@if67: <BROADCAST,MULTICAST,UP,LOWER_UP,M-DOWN> mtu 9500 qdisc noqueue state UP 
+    link/ether aa:c1:ab:1c:81:15 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.2.10/24 scope global eth1
+       valid_lft forever preferred_lft forever
+    inet6 fe80::a8c1:abff:fe1c:8115/64 scope link 
+       valid_lft forever preferred_lft forever
+default via 172.20.20.1 dev eth0 
+172.20.20.0/24 dev eth0 scope link  src 172.20.20.10 
+192.168.0.0/16 via 192.168.2.1 dev eth1 
+192.168.2.0/24 dev eth1 scope link  src 192.168.2.10 
+=== SERVER 3 ===
+52: eth1@if51: <BROADCAST,MULTICAST,UP,LOWER_UP,M-DOWN> mtu 9500 qdisc noqueue state UP 
+    link/ether aa:c1:ab:31:d7:f8 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.3.10/24 scope global eth1
+       valid_lft forever preferred_lft forever
+    inet6 fe80::a8c1:abff:fe31:d7f8/64 scope link 
+       valid_lft forever preferred_lft forever
+default via 172.20.20.1 dev eth0 
+172.20.20.0/24 dev eth0 scope link  src 172.20.20.11 
+192.168.0.0/16 via 192.168.3.1 dev eth1 
+192.168.3.0/24 dev eth1 scope link  src 192.168.3.10 
+=== SERVER NETWORK ECMP ===
+192.168.3.0/24 nhid 26 proto bgp metric 20 
+	nexthop via 10.100.1.1 dev eth1 weight 1 
+	nexthop via 10.100.4.1 dev eth2 weight 1 
+=== SERVER CONNECTIVITY TESTS ===
+=== SERVER 1 -> SERVER 2 ===
+PING 192.168.2.10 (192.168.2.10) from 192.168.1.10: 56 data bytes
+64 bytes from 192.168.2.10: seq=0 ttl=61 time=0.473 ms
+64 bytes from 192.168.2.10: seq=1 ttl=61 time=0.287 ms
+64 bytes from 192.168.2.10: seq=2 ttl=61 time=0.158 ms
+64 bytes from 192.168.2.10: seq=3 ttl=61 time=0.156 ms
+64 bytes from 192.168.2.10: seq=4 ttl=61 time=0.157 ms
+
+--- 192.168.2.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.156/0.246/0.473 ms
+=== SERVER 1 -> SERVER 3 ===
+PING 192.168.3.10 (192.168.3.10) from 192.168.1.10: 56 data bytes
+64 bytes from 192.168.3.10: seq=0 ttl=61 time=0.317 ms
+64 bytes from 192.168.3.10: seq=1 ttl=61 time=0.157 ms
+64 bytes from 192.168.3.10: seq=2 ttl=61 time=0.155 ms
+64 bytes from 192.168.3.10: seq=3 ttl=61 time=0.145 ms
+64 bytes from 192.168.3.10: seq=4 ttl=61 time=0.142 ms
+
+--- 192.168.3.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.142/0.183/0.317 ms
+=== SERVER 2 -> SERVER 1 ===
+PING 192.168.1.10 (192.168.1.10) from 192.168.2.10: 56 data bytes
+64 bytes from 192.168.1.10: seq=0 ttl=61 time=0.158 ms
+64 bytes from 192.168.1.10: seq=1 ttl=61 time=0.146 ms
+64 bytes from 192.168.1.10: seq=2 ttl=61 time=0.152 ms
+64 bytes from 192.168.1.10: seq=3 ttl=61 time=0.170 ms
+64 bytes from 192.168.1.10: seq=4 ttl=61 time=0.165 ms
+
+--- 192.168.1.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.146/0.158/0.170 ms
+=== SERVER 2 -> SERVER 3 ===
+PING 192.168.3.10 (192.168.3.10) from 192.168.2.10: 56 data bytes
+64 bytes from 192.168.3.10: seq=0 ttl=61 time=0.291 ms
+64 bytes from 192.168.3.10: seq=1 ttl=61 time=0.132 ms
+64 bytes from 192.168.3.10: seq=2 ttl=61 time=0.139 ms
+64 bytes from 192.168.3.10: seq=3 ttl=61 time=0.139 ms
+64 bytes from 192.168.3.10: seq=4 ttl=61 time=0.142 ms
+
+--- 192.168.3.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.132/0.168/0.291 ms
+=== SERVER 3 -> SERVER 1 ===
+PING 192.168.1.10 (192.168.1.10) from 192.168.3.10: 56 data bytes
+64 bytes from 192.168.1.10: seq=0 ttl=61 time=0.239 ms
+64 bytes from 192.168.1.10: seq=1 ttl=61 time=0.166 ms
+64 bytes from 192.168.1.10: seq=2 ttl=61 time=0.294 ms
+64 bytes from 192.168.1.10: seq=3 ttl=61 time=0.147 ms
+64 bytes from 192.168.1.10: seq=4 ttl=61 time=0.158 ms
+
+--- 192.168.1.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.147/0.200/0.294 ms
+=== SERVER 3 -> SERVER 2 ===
+PING 192.168.2.10 (192.168.2.10) from 192.168.3.10: 56 data bytes
+64 bytes from 192.168.2.10: seq=0 ttl=61 time=0.181 ms
+64 bytes from 192.168.2.10: seq=1 ttl=61 time=0.155 ms
+64 bytes from 192.168.2.10: seq=2 ttl=61 time=0.150 ms
+64 bytes from 192.168.2.10: seq=3 ttl=61 time=0.261 ms
+64 bytes from 192.168.2.10: seq=4 ttl=61 time=0.145 ms
+
+--- 192.168.2.10 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.145/0.178/0.261 ms

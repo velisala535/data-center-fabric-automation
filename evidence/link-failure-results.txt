@@ -1,0 +1,40 @@
+=== BASELINE CONNECTIVITY SUMMARY ===
+=== LEAF 1 -> LEAF 2 ===
+5 packets transmitted, 5 packets received, 0% packet loss
+=== LEAF 1 -> LEAF 3 ===
+5 packets transmitted, 5 packets received, 0% packet loss
+=== LEAF 2 -> LEAF 1 ===
+5 packets transmitted, 5 packets received, 0% packet loss
+=== LEAF 2 -> LEAF 3 ===
+5 packets transmitted, 5 packets received, 0% packet loss
+=== LEAF 3 -> LEAF 1 ===
+5 packets transmitted, 5 packets received, 0% packet loss
+=== LEAF 3 -> LEAF 2 ===
+5 packets transmitted, 5 packets received, 0% packet loss
+=== DISABLE LEAF1 UPLINK TO SPINE1 ===
+=== BGP SESSION STATUS ===
+
+IPv4 Unicast Summary:
+BGP router identifier 10.255.1.11, local AS number 65101 VRF default vrf-id 0
+BGP table version 12
+RIB entries 4, using 640 bytes of memory
+Peers 2, using 46 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.100.1.1      4      65000        21        21        0    0    0 00:00:05       Active        0 N/A
+10.100.4.1      4      65000        17        29       12    0    0 00:03:59            3        4 N/A
+
+Total number of neighbors 2
+=== REMAINING FORWARDING PATH ===
+10.255.1.13 nhid 23 via 10.100.4.1 dev eth2 proto bgp metric 20 
+=== CONNECTIVITY DURING LINK FAILURE ===
+PING 10.255.1.13 (10.255.1.13) from 10.255.1.11: 56 data bytes
+64 bytes from 10.255.1.13: seq=0 ttl=63 time=0.117 ms
+64 bytes from 10.255.1.13: seq=1 ttl=63 time=0.088 ms
+64 bytes from 10.255.1.13: seq=2 ttl=63 time=0.060 ms
+64 bytes from 10.255.1.13: seq=3 ttl=63 time=0.101 ms
+64 bytes from 10.255.1.13: seq=4 ttl=63 time=0.105 ms
+
+--- 10.255.1.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.060/0.094/0.117 ms

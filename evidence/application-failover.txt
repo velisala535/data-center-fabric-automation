@@ -1,0 +1,29 @@
+=== ISOLATE SPINE1 ===
+=== SURVIVING APPLICATION ROUTE ===
+192.168.3.0/24 nhid 26 via 10.100.4.1 dev eth2 proto bgp metric 20 
+[PASS] Server 1 request 1
+[PASS] Server 1 request 2
+[PASS] Server 1 request 3
+[PASS] Server 1 request 4
+[PASS] Server 1 request 5
+[PASS] Server 1 request 6
+[PASS] Server 1 request 7
+[PASS] Server 1 request 8
+[PASS] Server 1 request 9
+[PASS] Server 1 request 10
+[PASS] Server 2 request 1
+[PASS] Server 2 request 2
+[PASS] Server 2 request 3
+[PASS] Server 2 request 4
+[PASS] Server 2 request 5
+[PASS] Server 2 request 6
+[PASS] Server 2 request 7
+[PASS] Server 2 request 8
+[PASS] Server 2 request 9
+[PASS] Server 2 request 10
+=== APPLICATION RESILIENCE SUMMARY ===
+Total requests: 20
+Successful: 20
+Failed: 0
+Success rate: 100%
+=== RESTORING SPINE1 ===

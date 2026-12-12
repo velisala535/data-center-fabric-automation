@@ -1,0 +1,35 @@
+[PASS] spine1 BGP neighbor 10.100.1.2
+[PASS] spine1 BGP neighbor 10.100.2.2
+[PASS] spine1 BGP neighbor 10.100.3.2
+[PASS] spine2 BGP neighbor 10.100.4.2
+[PASS] spine2 BGP neighbor 10.100.5.2
+[PASS] spine2 BGP neighbor 10.100.6.2
+[PASS] leaf1 BGP neighbor 10.100.1.1
+[PASS] leaf1 BGP neighbor 10.100.4.1
+[PASS] leaf2 BGP neighbor 10.100.2.1
+[PASS] leaf2 BGP neighbor 10.100.5.1
+[PASS] leaf3 BGP neighbor 10.100.3.1
+[PASS] leaf3 BGP neighbor 10.100.6.1
+[PASS] leaf1 installed route 192.168.2.0/24
+[PASS] leaf1 ECMP redundancy 192.168.2.0/24
+[PASS] leaf1 installed route 192.168.3.0/24
+[PASS] leaf1 ECMP redundancy 192.168.3.0/24
+[PASS] leaf2 installed route 192.168.1.0/24
+[PASS] leaf2 ECMP redundancy 192.168.1.0/24
+[PASS] leaf2 installed route 192.168.3.0/24
+[PASS] leaf2 ECMP redundancy 192.168.3.0/24
+[PASS] leaf3 installed route 192.168.1.0/24
+[PASS] leaf3 ECMP redundancy 192.168.1.0/24
+[PASS] leaf3 installed route 192.168.2.0/24
+[PASS] leaf3 ECMP redundancy 192.168.2.0/24
+
+=== FABRIC VALIDATION SUMMARY ===
+Total checks: 24
+Passed: 24
+Failed: 0
+Success rate: 100.00%
+Overall: PASS
+=== AUTOMATED APPLICATION VERIFICATION ===
+[PASS] Server 1 HTTP connectivity
+[PASS] Server 2 HTTP connectivity
+=== REPRODUCIBILITY: PASS ===

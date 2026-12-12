@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Center Fabric Assurance</title>
+<style>
+body {
+ background:#0f172a;color:#e2e8f0;
+ font-family:Arial,sans-serif;
+ max-width:1100px;margin:auto;padding:35px;
+}
+h1 {color:#38bdf8}
+h2 {color:#4ade80;margin:12px 0}
+.grid {
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:16px;
+}
+.card,.scenario {
+ background:#1e293b;border:1px solid #334155;
+ border-radius:12px;padding:20px;
+}
+.scenario {margin-bottom:12px}
+span {float:right}
+.track {
+ background:#ef4444;height:12px;
+ border-radius:6px;margin-top:15px;overflow:hidden;
+}
+.bar {background:#22c55e;height:100%}
+small,p {color:#94a3b8}
+footer {
+ border-top:1px solid #334155;
+ margin-top:30px;padding-top:20px;
+}
+</style>
+</head>
+<body>
+<small>NETWORK ENGINEERING / NETDEVOPS / RELIABILITY</small>
+<h1>Data Center Fabric Assurance</h1>
+<p>Spine-Leaf Infrastructure | eBGP | ECMP | Python Automation</p>
+
+<div class="grid"><div class="card"><small>Infrastructure Nodes</small><h2>8</h2></div><div class="card"><small>Network Links</small><h2>9</h2></div><div class="card"><small>Validator Coverage</small><h2>100%</h2></div><div class="card"><small>Path Withdrawal</small><h2>84 ms</h2></div><div class="card"><small>ECMP Restoration</small><h2>79 ms</h2></div><div class="card"><small>ICMP Delivery</small><h2>99%</h2></div><div class="card"><small>HTTP Resilience</small><h2>20/20</h2></div><div class="card"><small>BGP Sessions</small><h2>6</h2></div></div>
+
+<h2>Network Regression Lifecycle</h2>
+
+    <div class="scenario">
+        <strong>Healthy baseline</strong>
+        <span>24/24</span>
+        <div class="track">
+            <div class="bar" style="width:100.0%"></div>
+        </div>
+    </div>
+    
+    <div class="scenario">
+        <strong>Spine isolation</strong>
+        <span>12/24</span>
+        <div class="track">
+            <div class="bar" style="width:50.0%"></div>
+        </div>
+    </div>
+    
+    <div class="scenario">
+        <strong>Network recovery</strong>
+        <span>24/24</span>
+        <div class="track">
+            <div class="bar" style="width:100.0%"></div>
+        </div>
+    </div>
+    
+    <div class="scenario">
+        <strong>Fresh deployment</strong>
+        <span>24/24</span>
+        <div class="track">
+            <div class="bar" style="width:100.0%"></div>
+        </div>
+    </div>
+    
+
+<footer>
+<strong>Jayanth Velisala</strong>
+<p>Independent virtual data center engineering project.</p>
+<p>Snapshot dashboard generated from captured laboratory evidence.
+Timings are individual lab observations.
+HTTP resilience was measured after convergence.
+Infrastructure counts describe the configured topology.
+Coverage applies to the validator module only.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+=== LINK FAILURE ===
+=== LINK RESTORATION ===
+Ping exit code: 0
+=== CONTINUOUS TRAFFIC RESULTS ===
+64 bytes from 10.255.1.13: seq=99 ttl=63 time=0.151 ms
+
+--- 10.255.1.13 ping statistics ---
+100 packets transmitted, 99 packets received, 1% packet loss
+round-trip min/avg/max = 0.085/0.142/0.312 ms
+=== FINAL FORWARDING TABLE ===
+10.255.1.13 nhid 23 proto bgp metric 20 
+	nexthop via 10.100.4.1 dev eth2 weight 1 
+	nexthop via 10.100.1.1 dev eth1 weight 1 

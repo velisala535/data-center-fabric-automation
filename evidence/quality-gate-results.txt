@@ -1,0 +1,19 @@
+=== DATA CENTER FABRIC QUALITY GATE ===
+test_cli_degraded_exit_code (test_cli.FabricCLITests.test_cli_degraded_exit_code) ... ok
+test_cli_healthy_exit_code (test_cli.FabricCLITests.test_cli_healthy_exit_code) ... ok
+test_healthy_baseline (test_validate_fabric.FabricValidationTests.test_healthy_baseline) ... ok
+test_network_recovery (test_validate_fabric.FabricValidationTests.test_network_recovery) ... ok
+test_spine_failure_detection (test_validate_fabric.FabricValidationTests.test_spine_failure_detection) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.007s
+
+OK
+Name                            Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------
+automation/validate_fabric.py      54      0     16      0   100%
+---------------------------------------------------------------------------
+TOTAL                              54      0     16      0   100%
+Wrote HTML report to htmlcov/index.html
+Wrote JSON report to coverage.json
+=== QUALITY GATE: PASS ===

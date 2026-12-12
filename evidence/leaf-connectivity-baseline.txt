@@ -1,0 +1,72 @@
+
+=== LEAF 1 -> LEAF 2 ===
+PING 10.255.1.12 (10.255.1.12) from 10.255.1.11: 56 data bytes
+64 bytes from 10.255.1.12: seq=0 ttl=63 time=0.399 ms
+64 bytes from 10.255.1.12: seq=1 ttl=63 time=0.147 ms
+64 bytes from 10.255.1.12: seq=2 ttl=63 time=0.156 ms
+64 bytes from 10.255.1.12: seq=3 ttl=63 time=0.130 ms
+64 bytes from 10.255.1.12: seq=4 ttl=63 time=0.135 ms
+
+--- 10.255.1.12 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.130/0.193/0.399 ms
+
+=== LEAF 1 -> LEAF 3 ===
+PING 10.255.1.13 (10.255.1.13) from 10.255.1.11: 56 data bytes
+64 bytes from 10.255.1.13: seq=0 ttl=63 time=0.253 ms
+64 bytes from 10.255.1.13: seq=1 ttl=63 time=0.135 ms
+64 bytes from 10.255.1.13: seq=2 ttl=63 time=0.138 ms
+64 bytes from 10.255.1.13: seq=3 ttl=63 time=0.134 ms
+64 bytes from 10.255.1.13: seq=4 ttl=63 time=0.139 ms
+
+--- 10.255.1.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.134/0.159/0.253 ms
+
+=== LEAF 2 -> LEAF 1 ===
+PING 10.255.1.11 (10.255.1.11) from 10.255.1.12: 56 data bytes
+64 bytes from 10.255.1.11: seq=0 ttl=63 time=0.124 ms
+64 bytes from 10.255.1.11: seq=1 ttl=63 time=0.126 ms
+64 bytes from 10.255.1.11: seq=2 ttl=63 time=0.126 ms
+64 bytes from 10.255.1.11: seq=3 ttl=63 time=0.117 ms
+64 bytes from 10.255.1.11: seq=4 ttl=63 time=0.129 ms
+
+--- 10.255.1.11 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.117/0.124/0.129 ms
+
+=== LEAF 2 -> LEAF 3 ===
+PING 10.255.1.13 (10.255.1.13) from 10.255.1.12: 56 data bytes
+64 bytes from 10.255.1.13: seq=0 ttl=63 time=0.254 ms
+64 bytes from 10.255.1.13: seq=1 ttl=63 time=0.147 ms
+64 bytes from 10.255.1.13: seq=2 ttl=63 time=0.127 ms
+64 bytes from 10.255.1.13: seq=3 ttl=63 time=0.132 ms
+64 bytes from 10.255.1.13: seq=4 ttl=63 time=0.151 ms
+
+--- 10.255.1.13 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.127/0.162/0.254 ms
+
+=== LEAF 3 -> LEAF 1 ===
+PING 10.255.1.11 (10.255.1.11) from 10.255.1.13: 56 data bytes
+64 bytes from 10.255.1.11: seq=0 ttl=63 time=0.138 ms
+64 bytes from 10.255.1.11: seq=1 ttl=63 time=0.143 ms
+64 bytes from 10.255.1.11: seq=2 ttl=63 time=0.143 ms
+64 bytes from 10.255.1.11: seq=3 ttl=63 time=0.148 ms
+64 bytes from 10.255.1.11: seq=4 ttl=63 time=0.143 ms
+
+--- 10.255.1.11 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.138/0.143/0.148 ms
+
+=== LEAF 3 -> LEAF 2 ===
+PING 10.255.1.12 (10.255.1.12) from 10.255.1.13: 56 data bytes
+64 bytes from 10.255.1.12: seq=0 ttl=63 time=0.154 ms
+64 bytes from 10.255.1.12: seq=1 ttl=63 time=0.133 ms
+64 bytes from 10.255.1.12: seq=2 ttl=63 time=0.166 ms
+64 bytes from 10.255.1.12: seq=3 ttl=63 time=0.136 ms
+64 bytes from 10.255.1.12: seq=4 ttl=63 time=0.134 ms
+
+--- 10.255.1.12 ping statistics ---
+5 packets transmitted, 5 packets received, 0% packet loss
+round-trip min/avg/max = 0.133/0.144/0.166 ms
