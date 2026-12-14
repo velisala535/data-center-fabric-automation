@@ -1,5 +1,7 @@
 # Data Center Fabric Automation & Network Assurance
 
+[![Engineering Dashboard](https://img.shields.io/badge/View-Engineering_Dashboard-0284C7?style=for-the-badge&logo=github&logoColor=white)](https://velisala535.github.io/data-center-fabric-automation/fabric-dashboard.html)
+
 [![Data Center Fabric CI](https://github.com/velisala535/data-center-fabric-automation/actions/workflows/fabric-ci.yml/badge.svg)](https://github.com/velisala535/data-center-fabric-automation/actions/workflows/fabric-ci.yml)
 
 ![Python](https://img.shields.io/badge/Python-Automation-blue)
